@@ -17,7 +17,7 @@ class ref:Ref(deref) {
 }
 
 instance memory(t) : Ref(t) {
-    function store(loc: memory(t), value: t) -> () {
+   function store(loc: memory(t), value: t) -> () {
         // We don't have a `ValueTy` bound on `t` anywhere, so this should raise a type error...
         let vw = ValueTy.rep(value);
     }
