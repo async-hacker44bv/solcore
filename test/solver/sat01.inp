@@ -1,5 +1,5 @@
 class a : Eq; 
 instance word : Eq ;
-instance a : Eq => Foo(a) : Eq ;
+instance (a : Eq) => Foo(a) : Eq ;
 
-sat : {Foo (Foo word) : Eq};
+sat : {Foo(word) : Eq};
