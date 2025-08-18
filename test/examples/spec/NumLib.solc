@@ -93,7 +93,7 @@ function ne(x:a, y:a) {
   return not(Eq.eq(x,y));
 }
 
-forall a. // a:Eq =>
+forall a. a:Eq =>
 class a:Num {
   function toWord(x:a) -> word;
   function fromWord(x:word) -> a;

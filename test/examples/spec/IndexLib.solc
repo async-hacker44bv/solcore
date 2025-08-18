@@ -47,7 +47,9 @@ instance address:Typedef(word) {
 }
 
 instance address:Eq {
-  function eq(x:address, y:address) -> Bool { return Eq.eq(Typedef.rep(x), Typedef.rep(y)); }
+  function eq(x : address , y : address) -> Bool {
+    return Eq.eq(Typedef.rep(x), Typedef.rep(y));
+  }
 }
 
 data storage(a) = storage(word);
